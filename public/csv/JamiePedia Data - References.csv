@@ -28,29 +28,37 @@ CADMIUM_COLORS,constant-companions,2:23.5,2:28.5,lyrical,"Baby, do you know what
 CADMIUM_COLORS,constant-companions,3:57.5,4:03.7,lyrical,"Baby, do you know what you wanna hear | 'Cause you can say the word, make it oh so clear"
 CADMIUM_COLORS,rainy-day,4:16.3,4:25.4,lyrical,I kept a bullet in the chamber for a rainy day | But what's the point in planning for it anyway | I've got too many colors for a shade of grey
 CADMIUM_COLORS,AUTUMN_EVERY_DAY,4:27,4:29.7,lyrical,autumn every <single> day
-CLOUDDROP,constant-companions,1:04,1:07,melodic,
-CLOUDDROP,constant-companions,1:33,1:41,melodic,
-CLOUDDROP,fantasize,1:41,1:44,melodic,
-CLOUDDROP,constant-companions,1:44,1:52,melodic,
-CLOUDDROP,constant-companions,1:52,1:57,melodic,
-CLOUDDROP,vox-f-804,2:22.8,3:40,sample,
-CLOUDDROP,constant-companions,3:18,3:20,melodic,
-CLOUDDROP,constant-companions,3:31,3:33,melodic,
-CLOUDDROP,constant-companions,3:38,3:40,melodic,
-CLOUDDROP,constant-companions,3:44,3:54,melodic,
+CLOUDDROP,constant-companions,1:04.4,1:07,melodic,
+CLOUDDROP,constant-companions,1:33.9,1:42,melodic,
+CLOUDDROP,fantasize,1:41.4,1:44,melodic,
+CLOUDDROP,constant-companions,1:44.4,1:53.3,melodic,
+CLOUDDROP,constant-companions,1:52.7,1:57.6,melodic,
+CLOUDDROP,CADMIUM_COLORS,1:45,1:49.7,lyrical,you know what it's like to die | To see the sparkle fade from inside your eye
+CLOUDDROP,vox-f-804,2:22.8,3:40.4,sample,
+CLOUDDROP,constant-companions,3:18.4,3:20,melodic,
+CLOUDDROP,constant-companions,3:31.6,3:33.2,melodic,
+CLOUDDROP,constant-companions,3:38.1,3:39.7,melodic,
+CLOUDDROP,I_WISH_THAT_I_COULD_FALL,3:40.7,3:43,lyrical,wishing she could fall
+CLOUDDROP,I_WISH_THAT_I_COULD_FALL,3:42,3:44.4,lyrical,And wishing I could fall
+CLOUDDROP,constant-companions,3:44.8,3:54.3,melodic,
 CLOUDDROP,constant-companions,3:58,4:07,melodic,
 CLOUDDROP,constant-companions,4:07,4:12,melodic,
-CLOUDDROP,constant-companions,4:12,4:19,melodic,
-CLOUDDROP,jya,4:20,4:20,sample,
-CLOUDDROP,fantasize,4:20,4:22,melodic,
-CLOUDDROP,constant-companions,4:22,4:30,melodic,
-CLOUDDROP,constant-companions,4:33,4:41,melodic,
-CLOUDDROP,jerma-woo,4:42,4:42,sample,
-CLOUDDROP,constant-companions,5:05,5:12,melodic,
+CLOUDDROP,I_WISH_THAT_I_COULD_FALL,4:07,4:12,lyrical,All I wanna do is to do you right
+CLOUDDROP,constant-companions,4:12,4:17,melodic,
+CLOUDDROP,jya,4:20.55,4:20.95,sample,
+CLOUDDROP,fantasize,4:20.8,4:22.1,melodic,
+CLOUDDROP,DYAD,4:20.8,4:22.1,sample,
+CLOUDDROP,constant-companions,4:22.6,4:30.8,melodic,
+CLOUDDROP,constant-companions,4:22.6,4:30.8,lyrical,
+CLOUDDROP,constant-companions,4:33.1,4:41.3,melodic,
+CLOUDDROP,constant-companions,4:33.1,4:41.3,lyrical,
+CLOUDDROP,jerma-woo,4:43.1,4:43.4,sample,
+CLOUDDROP,constant-companions,5:05.4,5:12,melodic,
 CLOUDDROP,fantasize,5:13,5:15,melodic,
-CLOUDDROP,constant-companions,5:16,5:24,melodic,
-CLOUDDROP,constant-companions,5:26,5:28,melodic,
-CLOUDDROP,constant-companions,5:32,5:45,melodic,
+CLOUDDROP,constant-companions,5:16,5:23.7,melodic,
+CLOUDDROP,constant-companions,5:26.6,5:28.2,melodic,
+CLOUDDROP,constant-companions,5:32,5:37.1,melodic,
+CLOUDDROP,constant-companions,5:37.4,5:45,melodic,
 CLOUDDROP,constant-companions,3:24.8,3:27,melodic,
 CLOUDDROP,rainy-day,5:30.5,5:41,lyrical,You've got far too many colors for some hopeless shade of grey | Where the clouds that blot the sun out never seem to overstay
 CONNECT_COMMUNE,paisley-pudge,0:29,0:30.83,melodic,
@@ -332,21 +340,27 @@ MACHINE_LOVE,eared-robot,2:43.3,2:44.8,lyrical,恋をして
 MACHINE_LOVE,eared-robot,3:18.9,3:20,lyrical,恋をして
 MACHINE_LOVE,eared-robot,3:21.7,3:23.7,lyrical,恋をして
 MACHINE_LOVE,eared-robot,3:24.3,3:29,lyrical,その過去を 捨てて ここまでおいで
-MANIFESTO,fantasize,0:20,0:25,melodic,
-MANIFESTO,fantasize,0:43,0:45,melodic,
-MANIFESTO,constant-companions,0:45,0:48,melodic,
-MANIFESTO,fantasize,0:48,0:51,melodic,
-MANIFESTO,constant-companions,0:51,0:53,melodic,
-MANIFESTO,fantasize,0:54,0:56,melodic,
-MANIFESTO,constant-companions,0:56,0:58,melodic,
-MANIFESTO,constant-companions,1:21,1:39,melodic,
-MANIFESTO,fantasize,1:58,2:01,melodic,
-MANIFESTO,constant-companions,2:01,2:03,melodic,
-MANIFESTO,fantasize,2:03,2:05,melodic,
-MANIFESTO,constant-companions,2:06,2:08,melodic,
-MANIFESTO,fantasize,2:09,2:11,melodic,
-MANIFESTO,constant-companions,2:11,2:14,melodic,
-MANIFESTO,constant-companions,2:36,2:54,melodic,
+MANIFESTO,fantasize,0:20.3,0:26,melodic,
+MANIFESTO,fantasize,0:43,0:45.8,melodic,
+MANIFESTO,constant-companions,0:45.9,0:48.6,melodic,
+MANIFESTO,fantasize,0:48.9,0:51.05,melodic,
+MANIFESTO,constant-companions,0:51.1,0:53.8,melodic,
+MANIFESTO,fantasize,0:54.1,0:56.4,melodic,
+MANIFESTO,constant-companions,0:56.5,0:58.9,melodic,
+MANIFESTO,constant-companions,00:56.5,0:58,lyrical,"Baby, do you know what you wanna hear"
+MANIFESTO,want-to-do,1:17.4,1:22.6,lyrical,all I wanna do is to do you right
+MANIFESTO,constant-companions,1:21,1:28.5,melodic,
+MANIFESTO,constant-companions,1:31.6,1:39.1,melodic,
+MANIFESTO,fantasize,1:58.4,2:01,melodic,
+MANIFESTO,constant-companions,2:01.1,2:03.7,melodic,
+MANIFESTO,fantasize,2:03.8,2:06.3,melodic,
+MANIFESTO,constant-companions,2:06.4,2:09,melodic,
+MANIFESTO,fantasize,2:09,2:11.6,melodic,
+MANIFESTO,constant-companions,2:11.7,2:14.1,melodic,
+MANIFESTO,constant-companions,2:11.7,2:14.1,lyrical,"Baby, do you know what you wanna hear"
+MANIFESTO,want-to-do,2:32.6,2:37.9,lyrical,all I wanna do is to do you right
+MANIFESTO,constant-companions,2:36.2,2:43.6,melodic,
+MANIFESTO,constant-companions,2:46.7,2:54.3,melodic,
 MANIFESTO,rainy-day,2:24.5,2:32.5,lyrical,But what's the point in planning anyways? | A thousand colors in a shade of grey | Manifesto for a rainy day
 MY_DARLING_MY_COMPANION,constant-companions,3:21,3:29,melodic,
 MY_DARLING_MY_COMPANION,GENTLE_HEART,1:42,1:43,lyrical,gentle heart
@@ -457,6 +471,14 @@ SHINY_CHARIOT,MY_DARLING_MY_COMPANION,1:09.08,1:11,lyrical,i try so hard to trus
 SHINY_CHARIOT,MY_DARLING_MY_COMPANION,1:13,1:15,lyrical,i hold out for the breakthrough
 SHINY_CHARIOT,MY_DARLING_MY_COMPANION,1:17,1:18,lyrical,it never seems to reach you
 SHINY_CHARIOT,MY_DARLING_MY_COMPANION,1:26,1:29,lyrical,my darling my companion
+STRAWBERRY,where-hearts-thaw,1:00.3,1:27,melodic,
+STRAWBERRY,where-hearts-thaw,2:39.9,2:41.6,melodic,
+STRAWBERRY,all-for-a-show,0:26.1,0:29.5,melodic,
+STRAWBERRY,all-for-a-show,1:08.9,1:12.2,melodic,
+STRAWBERRY,all-for-a-show,1:10.7,1:13.2,melodic,
+STRAWBERRY,all-for-a-show,1:23,1:26.3,melodic,
+STRAWBERRY,all-for-a-show,2:19.8,2:23.6,melodic,
+STRAWBERRY,GENTLE_HEART,2:27.9,2:28.7,lyrical,gentle heart
 SPACE_CENTER,space-center-a,0:18,0:32,melodic,
 SPACE_CENTER,space-center-b,0:33,0:49,melodic,
 SPACE_CENTER,space-center-a,1:10,1:24,melodic,
@@ -644,3 +666,13 @@ AUTUMN_EVERY_DAY,autumn-every-day,4:48.7,4:50.8,melodic,
 AUTUMN_EVERY_DAY,autumn-every-day,4:52.1,4:54.3,melodic,
 AUTUMN_EVERY_DAY,autumn-every-day,4:55.8,4:57.9,melodic,
 AUTUMN_EVERY_DAY,jijo,5:11.2,5:17.5,melodic,
+NO_EULOGIES,constant-companions,0:21.67,0:28.3,melodic,
+NO_EULOGIES,constant-companions,0:21.67,0:24.8,lyrical,the words you want to hear
+NO_EULOGIES,constant-companions,1:33.6,1:40.3,melodic,
+NO_EULOGIES,constant-companions,1:33.6,1:36.9,lyrical,"Cause I could say the word, make it all so clear"
+ITS_2013_AGAIN_AGAIN,CHINATOWN_BLUES,1:52.3,1:54.8,lyrical,"Oh, I'll never go"
+ITS_2013_AGAIN_AGAIN,CHINATOWN_BLUES,1:55.8,1:58.5,lyrical,I wanna hold you close
+ITS_2013_AGAIN_AGAIN,CHINATOWN_BLUES,1:59.3,2:01.8,lyrical,I won't let you go
+ITS_2013_AGAIN_AGAIN,CHINATOWN_BLUES,2:02.8,2:05.2,lyrical,"Come on, let's give them a show"
+ITS_2013_AGAIN_AGAIN,DESTINY,2:06.4,2:20.2,melodic,
+ITS_2013_AGAIN_AGAIN,DESTINY,2:06.4,2:20.2,lyrical,
